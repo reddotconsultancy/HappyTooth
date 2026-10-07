@@ -1,6 +1,7 @@
 import { MetadataRoute } from "next";
 import { getAllSlugs } from "@/lib/services-data";
 import { getAllLocalityParams } from "@/lib/locality-services";
+import { getAllAreaSlugs } from "@/lib/localities";
 
 export default function sitemap(): MetadataRoute.Sitemap {
  const baseUrl = "https://happytoothdental.in";
@@ -12,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   { path: "/contact", priority: 0.9, changeFrequency: "monthly" },
   { path: "/clinics/kallambalam", priority: 0.9, changeFrequency: "monthly" },
   { path: "/clinics/murukkumpuzha", priority: 0.9, changeFrequency: "monthly" },
+  { path: "/dentist-in", priority: 0.85, changeFrequency: "monthly" },
   { path: "/faq", priority: 0.8, changeFrequency: "monthly" },
   { path: "/international", priority: 0.8, changeFrequency: "monthly" },
   { path: "/facilities", priority: 0.8, changeFrequency: "monthly" },
@@ -38,6 +40,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
   priority: 0.85,
  }));
 
+ const areaPages = getAllAreaSlugs().map((locality) => ({
+  url: `${baseUrl}/dentist-in/${locality}`,
+  lastModified: new Date(),
+  changeFrequency: "monthly" as const,
+  priority: 0.8,
+ }));
+
  const staticEntries = staticPages.map(({ path, priority, changeFrequency }) => ({
   url: `${baseUrl}${path}`,
   lastModified: new Date(),
@@ -45,5 +54,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
   priority,
  }));
 
- return [...staticEntries, ...servicePages, ...localityPages];
+ return [...staticEntries, ...servicePages, ...localityPages, ...areaPages];
 }

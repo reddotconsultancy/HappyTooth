@@ -66,15 +66,16 @@ export const metadata: Metadata = {
    "max-snippet": -1,
   },
  },
+  // src/app/favicon.ico is emitted automatically by the file convention, so it
+  // is deliberately not repeated here: three competing <link rel="icon"> tags
+  // for the same URL is what left Google showing the generic globe.
   icons: {
    icon: [
-    { url: "/favicon.ico" },
     { url: "/images/happytooth-favicon-48x48.png", sizes: "48x48", type: "image/png" },
     { url: "/images/happytooth-favicon-96x96.png", sizes: "96x96", type: "image/png" },
     { url: "/images/happytooth-favicon-144x144.png", sizes: "144x144", type: "image/png" },
     { url: "/images/happytooth-favicon-192x192.png", sizes: "192x192", type: "image/png" },
    ],
-   shortcut: "/favicon.ico",
    apple: [
     { url: "/images/happytooth-favicon-180x180.png", sizes: "180x180", type: "image/png" },
    ],
@@ -165,7 +166,10 @@ export default function RootLayout({
     "areaServed": [
      "Kallambalam",
      "Varkala",
-     "Kazhakkoottam",
+     "Attingal",
+     "Chirayinkeezhu",
+     "Kadakkavoor",
+     "Navaikulam",
      "Nedumangad",
      "Thiruvananthapuram"
     ],
@@ -229,7 +233,10 @@ export default function RootLayout({
     "areaServed": [
      "Murukkumpuzha",
      "Thoppumukku",
+     "Mangalapuram",
+     "Kaniyapuram",
      "Kazhakkoottam",
+     "Menamkulam",
      "Attingal",
      "Pothencode",
      "Varkala",

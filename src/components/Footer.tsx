@@ -10,6 +10,7 @@ export default function Footer() {
   { name: "Facilities", path: "/facilities" },
   { name: "Kallambalam Clinic", path: "/clinics/kallambalam" },
   { name: "Murukkumpuzha Smile Studio", path: "/clinics/murukkumpuzha" },
+  { name: "Areas We Serve", path: "/dentist-in" },
   { name: "International Patients", path: "/international" },
   { name: "Blog", path: "/blog" },
   { name: "FAQ", path: "/faq" },
