@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import { newEventId, trackConversion } from "@/lib/oaiq";
 
 export default function AppointmentForm() {
  const today = new Date().toISOString().split("T")[0];
@@ -28,12 +29,15 @@ export default function AppointmentForm() {
    return;
   }
   setStatus("submitting");
-  
+  const eventId = newEventId("appt");
+
   try {
    const res = await fetch("/api/contact", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({
+     eventId,
+     sourceUrl: window.location.href,
      name: formData.name,
      email: formData.email,
      phone: formData.phone,
@@ -42,6 +46,7 @@ export default function AppointmentForm() {
    });
 
    if (res.ok) {
+    trackConversion("appointment_scheduled", eventId);
     setStatus("success");
     setFormData({
      name: "",

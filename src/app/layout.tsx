@@ -3,6 +3,7 @@ import { Rubik, Poppins } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import OpenAIPixel from "@/components/OpenAIPixel";
 
 const rubik = Rubik({
  variable: "--font-rubik",
@@ -271,6 +272,7 @@ export default function RootLayout({
     <Header />
     <main className="flex-grow">{children}</main>
     <Footer />
+    <OpenAIPixel />
    </body>
   </html>
  );

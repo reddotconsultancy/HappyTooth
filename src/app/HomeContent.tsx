@@ -5,6 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import ClinicCard from "@/components/ClinicCard";
 import ScrollReveal from "@/components/ScrollReveal";
+import { newEventId, trackConversion } from "@/lib/oaiq";
 
 export default function HomeContent() {
  const [selectedService, setSelectedService] = useState("");
@@ -72,6 +73,7 @@ export default function HomeContent() {
   const textMsg = `Hello HappyTooth! I would like to book an appointment for ${selectedService} at your ${selectedLocation}.`;
   const waLink = `https://wa.me/${waNumber}?text=${encodeURIComponent(textMsg)}`;
   
+  trackConversion("lead_created", newEventId("quickbook"));
   window.open(waLink, "_blank");
  };
 

@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { sendEmail } from "@/lib/email";
+import { sendServerConversion } from "@/lib/openai-conversions";
 import { escapeHtml, clamp, isEmail, isPhone, rateLimit, clientIp } from "@/lib/validate";
 
 export async function POST(req: Request) {
@@ -47,6 +48,17 @@ export async function POST(req: Request) {
    subject: `Website Inquiry from ${name}`,
    html,
   });
+
+  // Mirror the browser pixel conversion server-side (same id → de-duplicated).
+  const eventId = clamp(body?.eventId, 120);
+  if (eventId && /^[A-Za-z0-9_-]+$/.test(eventId)) {
+   const sourceUrl = clamp(body?.sourceUrl, 500);
+   await sendServerConversion({
+    eventId,
+    type: "appointment_scheduled",
+    sourceUrl: sourceUrl.startsWith("https://happytoothdental.in") ? sourceUrl : undefined,
+   });
+  }
 
   return NextResponse.json({ success: true });
  } catch (error) {
