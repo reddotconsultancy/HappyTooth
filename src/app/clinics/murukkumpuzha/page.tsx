@@ -64,7 +64,7 @@ export default function MurukkumpuzhaClinic() {
  const clinics = [
   {
    id: "murukkumpuzha",
-   name: "HappyTooth Smile Studio",
+   name: "Happy Tooth Smile Studio - Murukkumpuzha",
    branch: "Murukkumpuzha, Thiruvananthapuram",
    badge: "Flagship Studio · Open Daily",
    status: "Open All 7 Days",
@@ -80,7 +80,7 @@ export default function MurukkumpuzhaClinic() {
   },
   {
    id: "kallambalam",
-   name: "HappyTooth Dental Care & Root Canal Centre",
+   name: "Happy Tooth Dental Care - Kallambalam",
    branch: "Kallambalam, Thiruvananthapuram",
    badge: "Established Clinic · Serving since 2021",
    status: "Closed on Sundays",

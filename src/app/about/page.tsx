@@ -87,13 +87,13 @@ export default function About() {
   },
   {
    year: "2021",
-   title: "HappyTooth Dental Care & Root Canal Centre, Kallambalam",
+   title: "Happy Tooth Dental Care - Kallambalam",
    subtitle: "Her first clinic in Thiruvananthapuram",
    desc: "Since 2021, it has built a steady, largely word-of-mouth following among patients seeking to save compromised teeth with specialized root canals and conservative dentistry.",
   },
   {
    year: "Opening Soon / July 2026",
-   title: "HappyTooth Smile Studio, Murukkumpuzha",
+   title: "Happy Tooth Smile Studio - Murukkumpuzha",
    subtitle: "Her second and flagship clinic",
    desc: "A purpose-built specialist centre expanding into implantology, orthodontics, digital smile design, teeth whitening, and cosmetic dentistry, alongside endodontics. Same founding philosophy, broader scope.",
   },

@@ -404,7 +404,7 @@ export default function Facilities() {
         <span className="text-[10px] font-black text-accent-teal tracking-widest uppercase bg-white/10 py-1 px-3 rounded-full inline-block">
          Murukkumpuzha Smile Studio
         </span>
-        <h3 className="text-lg font-bold text-white">HappyTooth Smile Studio</h3>
+        <h3 className="text-lg font-bold text-white">Happy Tooth Smile Studio - Murukkumpuzha</h3>
         <div className="space-y-4 text-xs text-gray-200">
          <div className="flex items-start gap-3">
           <svg className="w-5 h-5 text-accent-teal shrink-0 mt-0.5" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
@@ -455,7 +455,7 @@ export default function Facilities() {
         <span className="text-[10px] font-black text-accent-teal tracking-widest uppercase bg-white/10 py-1 px-3 rounded-full inline-block">
          Kallambalam Clinic
         </span>
-        <h3 className="text-lg font-bold text-white">HappyTooth Dental Care & Root Canal Centre</h3>
+        <h3 className="text-lg font-bold text-white">Happy Tooth Dental Care - Kallambalam</h3>
         <div className="space-y-4 text-xs text-gray-200">
          <div className="flex items-start gap-3">
           <svg className="w-5 h-5 text-accent-teal shrink-0 mt-0.5" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">

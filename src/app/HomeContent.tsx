@@ -726,7 +726,7 @@ export default function HomeContent() {
 
      <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
       <ClinicCard
-       name="HappyTooth Smile Studio"
+       name="Happy Tooth Smile Studio - Murukkumpuzha"
        branch="Murukkumpuzha, Thiruvananthapuram"
        badge="Flagship Studio · Open Daily"
        status="Open All 7 Days"
@@ -740,7 +740,7 @@ export default function HomeContent() {
       />
 
       <ClinicCard
-       name="HappyTooth Dental Care"
+       name="Happy Tooth Dental Care - Kallambalam"
        branch="Kallambalam, Thiruvananthapuram"
        badge="Root Canal Centre · Serving since 2021"
        status="Closed on Sundays"

@@ -33,7 +33,7 @@ export const metadata = {
 export default function Contact() {
  const clinics = [
   {
-   name: "HappyTooth Smile Studio",
+   name: "Happy Tooth Smile Studio - Murukkumpuzha",
    branch: "Murukkumpuzha, Thiruvananthapuram",
    badge: "Flagship Studio · Open Daily",
    status: "Open All 7 Days",
@@ -48,7 +48,7 @@ export default function Contact() {
    mapUrl: "https://maps.app.goo.gl/cQFJMx9Nu4Sbyz6B6",
   },
   {
-   name: "HappyTooth Dental Care & Root Canal Centre",
+   name: "Happy Tooth Dental Care - Kallambalam",
    branch: "Kallambalam, Thiruvananthapuram",
    badge: "Established Clinic · Serving since 2021",
    status: "Closed on Sundays",
@@ -143,7 +143,7 @@ export default function Contact() {
          </svg>
         </div>
         <div>
-         <h3 className="text-sm font-extrabold text-navy-blue">HappyTooth Smile Studio</h3>
+         <h3 className="text-sm font-extrabold text-navy-blue">Happy Tooth Smile Studio - Murukkumpuzha</h3>
          <p className="text-xs text-soft-gray">Murukkumpuzha, Thiruvananthapuram</p>
         </div>
        </div>
@@ -187,7 +187,7 @@ export default function Contact() {
          </svg>
         </div>
         <div>
-         <h3 className="text-sm font-extrabold text-navy-blue">HappyTooth Dental Care & Root Canal Centre</h3>
+         <h3 className="text-sm font-extrabold text-navy-blue">Happy Tooth Dental Care - Kallambalam</h3>
          <p className="text-xs text-soft-gray">Kallambalam, Thiruvananthapuram</p>
         </div>
        </div>

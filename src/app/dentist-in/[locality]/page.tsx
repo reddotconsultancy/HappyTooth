@@ -97,7 +97,7 @@ export default async function AreaPage({
    {
     "@type": "Dentist",
     "@id": clinic.schemaId,
-    name: `${clinic.name} (${clinic.short})`,
+    name: clinic.name,
     url: `${BASE}${clinic.page}`,
     telephone: clinic.phone,
     areaServed: {

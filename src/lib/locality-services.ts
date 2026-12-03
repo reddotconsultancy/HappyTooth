@@ -29,7 +29,7 @@ export interface LocalityService {
 }
 
 const MURUK = {
- clinicName: "HappyTooth Smile Studio, Murukkumpuzha",
+ clinicName: "Happy Tooth Smile Studio - Murukkumpuzha",
  clinicShort: "Murukkumpuzha",
  phone: "+91 73561 00602",
  telLink: "tel:+917356100602",
@@ -39,7 +39,7 @@ const MURUK = {
 };
 
 const KALLAM = {
- clinicName: "HappyTooth Dental Care & Root Canal Centre, Kallambalam",
+ clinicName: "Happy Tooth Dental Care - Kallambalam",
  clinicShort: "Kallambalam",
  phone: "+91 87144 70808",
  telLink: "tel:+918714470808",
@@ -64,7 +64,7 @@ export const localityServices: LocalityService[] = [
   ],
   gettingHere: [
    "The studio is on the ground floor of Mangalasseri Tower at Thoppumukku junction, on the main road through Murukkumpuzha. There is private parking on site with room for six or more cars, so you can pull in directly rather than circling the junction.",
-   "Patients travel to us from Attingal, Kazhakoottam, Mangalapuram, Pothencode and Menamkulam, most within a fifteen to twenty minute drive. Being on the ground floor means no stairs, which matters more than people expect when you arrive with a swollen face and an abscess.",
+   "Patients travel to us from Attingal, Kazhakoottam, Mangalapuram, Pothencode and Menamkulam, most within a five to twenty minute drive. Being on the ground floor means no stairs, which matters more than people expect when you arrive with a swollen face and an abscess.",
   ],
   whyHereTitle: "Why have a root canal done here",
   whyHere: [

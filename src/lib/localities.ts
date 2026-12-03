@@ -42,7 +42,7 @@ export interface Area {
 export const CLINICS = {
  murukkumpuzha: {
   slug: "murukkumpuzha",
-  name: "HappyTooth Smile Studio",
+  name: "Happy Tooth Smile Studio - Murukkumpuzha",
   short: "Murukkumpuzha",
   schemaId: "https://happytoothdental.in/#clinic-murukkumpuzha",
   address: "Ground Floor, Mangalasseri Tower, Thoppumukku, Murukkumpuzha, Thiruvananthapuram 695302",
@@ -55,7 +55,7 @@ export const CLINICS = {
  },
  kallambalam: {
   slug: "kallambalam",
-  name: "HappyTooth Dental Care & Root Canal Centre",
+  name: "Happy Tooth Dental Care - Kallambalam",
   short: "Kallambalam",
   schemaId: "https://happytoothdental.in/#clinic-kallambalam",
   address: "Alinmoodu, Kallambalam to Varkala Road, Kallambalam, Thiruvananthapuram 695605",
@@ -113,14 +113,14 @@ export const areas: Area[] = [
   slug: "kaniyapuram",
   name: "Kaniyapuram",
   clinic: "murukkumpuzha",
-  km: 5,
+  km: 4,
   mins: 8,
   metaTitle: "Dentist in Kaniyapuram | Root Canal & Implant Clinic Nearby",
   metaDesc:
-   "Specialist dental care about 5 km from Kaniyapuram at HappyTooth Smile Studio, Thoppumukku. MDS Endodontist on site, open all 7 days, on-site parking. Call +91 73561 00602.",
+   "Specialist dental care about 4 km from Kaniyapuram at HappyTooth Smile Studio, Thoppumukku. MDS Endodontist on site, open all 7 days, on-site parking. Call +91 73561 00602.",
   heading: "Dentist in Kaniyapuram",
   intro: [
-   "Kaniyapuram sits on NH 66 between Murukkumpuzha and Kazhakkoottam, which puts it closer to our Smile Studio than most people realise. The drive is about 5 km and under ten minutes, which is usually less time than the wait at a busier clinic in town.",
+   "Kaniyapuram sits on NH 66 between Murukkumpuzha and Kazhakkoottam, which puts it closer to our Smile Studio than most people realise. The drive is about 4 km and under ten minutes, which is usually less time than the wait at a busier clinic in town.",
    "The practice was built around one idea that is easy to say and harder to run: every case is handled by the right specialist, not by whoever is free. It is why patients with a failed root canal, a tooth another clinic recommended extracting, or a child who will not sit in a chair tend to end up here.",
   ],
   gettingHere: [
@@ -136,7 +136,7 @@ export const areas: Area[] = [
   faqs: [
    {
     q: "How far is the clinic from Kaniyapuram?",
-    a: "About 5 km north along NH 66, which is roughly eight minutes of driving. The address is Mangalasseri Tower, Thoppumukku, Murukkumpuzha.",
+    a: "About 4 km north along NH 66, which is roughly eight minutes of driving. The address is Mangalasseri Tower, Thoppumukku, Murukkumpuzha.",
    },
    {
     q: "Do you open on Sundays?",
@@ -154,18 +154,18 @@ export const areas: Area[] = [
   name: "Kazhakkoottam",
   alsoSpelled: "Kazhakoottam",
   clinic: "murukkumpuzha",
-  km: 8,
+  km: 7,
   mins: 12,
   metaTitle: "Dentist in Kazhakkoottam | Specialist Clinic for Technopark Staff",
   metaDesc:
-   "Dental clinic about 8 km from Kazhakkoottam and Technopark. Specialist-led treatment at HappyTooth Smile Studio, open all 7 days so you can book around work. Free parking.",
+   "Dental clinic about 7 km from Kazhakkoottam and Technopark. Specialist-led treatment at HappyTooth Smile Studio, open all 7 days so you can book around work. Free parking.",
   heading: "Dentist in Kazhakkoottam",
   intro: [
    "Kazhakkoottam, spelled Kazhakoottam about as often, is where most of our working-age patients come from. Technopark is there, and the pattern is familiar: a tooth has been aching for weeks, every appointment slot is during office hours, and the problem gets postponed until it becomes an emergency.",
    "Two things make the Smile Studio workable for that. It is open all seven days, so a Sunday morning appointment is a normal booking rather than a favour. And treatment is planned to a stated number of visits, which matters when each visit costs you half a day.",
   ],
   gettingHere: [
-   "From Kazhakkoottam junction it is about 8 km north on NH 66, roughly twelve minutes against the morning flow and often quicker in the evening. The studio is at Thoppumukku junction, ground floor of Mangalasseri Tower, directly on the highway.",
+   "From Kazhakkoottam junction it is about 7 km north on NH 66, roughly twelve minutes against the morning flow and often quicker in the evening. The studio is at Thoppumukku junction, ground floor of Mangalasseri Tower, directly on the highway.",
    "Parking is on site and free, which is the part Technopark staff usually mention. No stairs, and the entrance is a few steps from where you park.",
   ],
   commonReasons: [
@@ -177,7 +177,7 @@ export const areas: Area[] = [
   faqs: [
    {
     q: "Is there a dental clinic closer to Technopark?",
-    a: "There are several, and if you need a routine filling the nearest one may suit you fine. The reason people drive the 8 km to us is specialist work: root canals by an MDS Endodontist, implants, orthodontics and smile design handled by the dentist trained in that field.",
+    a: "There are several, and if you need a routine filling the nearest one may suit you fine. The reason people drive the 7 km to us is specialist work: root canals by an MDS Endodontist, implants, orthodontics and smile design handled by the dentist trained in that field.",
    },
    {
     q: "Can I get an appointment outside working hours?",
@@ -194,18 +194,18 @@ export const areas: Area[] = [
   slug: "menamkulam",
   name: "Menamkulam",
   clinic: "murukkumpuzha",
-  km: 10,
-  mins: 14,
+  km: 7,
+  mins: 12,
   metaTitle: "Dentist in Menamkulam | Family & Specialist Dental Clinic",
   metaDesc:
-   "HappyTooth Smile Studio is about 10 km from Menamkulam on NH 66. Specialist-led dentistry, open all 7 days, on-site parking and step-free access. Call +91 73561 00602.",
+   "HappyTooth Smile Studio is about 7 km from Menamkulam on NH 66. Specialist-led dentistry, open all 7 days, on-site parking and step-free access. Call +91 73561 00602.",
   heading: "Dentist in Menamkulam",
   intro: [
-   "Menamkulam sits in the stretch between Kazhakkoottam and the coast, close enough to the city that most people assume their dental options lie south. Going north instead puts the Smile Studio about fourteen minutes away, usually with far less traffic to fight.",
+   "Menamkulam sits in the stretch between Kazhakkoottam and the coast, close enough to the city that most people assume their dental options lie south. Going north instead puts the Smile Studio about twelve minutes away, usually with far less traffic to fight.",
    "What you get for that drive is a practice where the person treating you is the person trained for your case. Our clinical director is an MDS in Endodontics, and the rest of the team is organised the same way, by specialisation rather than by whoever has a free chair.",
   ],
   gettingHere: [
-   "Join NH 66 and head north; the studio is at Thoppumukku junction in Murukkumpuzha, about 10 km on. It is on the ground floor of Mangalasseri Tower, visible from the main road.",
+   "Join NH 66 and head north; the studio is at Thoppumukku junction in Murukkumpuzha, about 7 km on. It is on the ground floor of Mangalasseri Tower, visible from the main road.",
    "There is parking on site, so you are not leaving the car on the highway shoulder. The entrance is step-free.",
   ],
   commonReasons: [
@@ -217,7 +217,7 @@ export const areas: Area[] = [
   faqs: [
    {
     q: "Why go north instead of into the city?",
-    a: "Traffic, parking and waiting time, mostly. The drive north is about fourteen minutes with parking at the door, which for many patients is quicker door to chair than a clinic in town.",
+    a: "Traffic, parking and waiting time, mostly. The drive north is about twelve minutes with parking at the door, which for many patients is quicker door to chair than a clinic in town.",
    },
    {
     q: "Do you treat children?",
@@ -234,14 +234,14 @@ export const areas: Area[] = [
   slug: "pothencode",
   name: "Pothencode",
   clinic: "murukkumpuzha",
-  km: 9,
+  km: 10,
   mins: 13,
   metaTitle: "Dentist in Pothencode | Root Canal, Implants & Family Dentistry",
   metaDesc:
-   "Specialist dental clinic about 9 km from Pothencode. HappyTooth Smile Studio, Thoppumukku: MDS Endodontist on site, open all 7 days, free parking. Call +91 73561 00602.",
+   "Specialist dental clinic about 10 km from Pothencode. HappyTooth Smile Studio, Thoppumukku: MDS Endodontist on site, open all 7 days, free parking. Call +91 73561 00602.",
   heading: "Dentist in Pothencode",
   intro: [
-   "Pothencode is inland from the highway, which means patients here are used to driving for anything specialised. The Smile Studio is about 9 km away, and the reason to make that particular drive is that the specialist work is done in house rather than referred on to someone in the city.",
+   "Pothencode is inland from the highway, which means patients here are used to driving for anything specialised. The Smile Studio is about 10 km away, and the reason to make that particular drive is that the specialist work is done in house rather than referred on to someone in the city.",
    "That is the practical difference. A clinic that refers your root canal elsewhere costs you a second set of appointments, a second opinion on the crown, and nobody holding the whole case. Here the diagnosis, the root canal and the crown that protects it afterwards are one plan with one price.",
   ],
   gettingHere: [
@@ -257,7 +257,7 @@ export const areas: Area[] = [
   faqs: [
    {
     q: "How long is the drive from Pothencode?",
-    a: "About 9 km, which is roughly thirteen minutes outside peak hours. The clinic is at Thoppumukku junction on NH 66 in Murukkumpuzha.",
+    a: "About 10 km, which is roughly thirteen minutes outside peak hours. The clinic is at Thoppumukku junction on NH 66 in Murukkumpuzha.",
    },
    {
     q: "Do you always try to save a tooth?",
@@ -274,19 +274,19 @@ export const areas: Area[] = [
   slug: "attingal",
   name: "Attingal",
   clinic: "kallambalam",
-  km: 10,
+  km: 9,
   mins: 12,
   metaTitle: "Dentist in Attingal | Specialist Root Canal Centre Nearby",
   metaDesc:
-   "Dental clinic about 10 km from Attingal at Alinmoodu, Kallambalam, plus a second studio 12 km south at Murukkumpuzha. Specialist root canal treatment. Call +91 87144 70808.",
+   "Dental clinic about 9 km from Attingal at Alinmoodu, Kallambalam, plus a second studio 13 km south at Murukkumpuzha. Specialist root canal treatment. Call +91 87144 70808.",
   heading: "Dentist in Attingal",
   intro: [
-   "Attingal is the one town in our catchment that sits almost exactly between the two clinics. Kallambalam is about 10 km north, Murukkumpuzha about 12 km south, and which one suits you depends more on your day than on the distance.",
+   "Attingal is the one town in our catchment that sits almost exactly between the two clinics. Kallambalam is about 9 km north, Murukkumpuzha about 13 km south, and which one suits you depends more on your day than on the distance.",
    "The Kallambalam centre is the original practice and the one built around root canal treatment, which is where its reputation in this district came from. The Murukkumpuzha studio is the larger, newer facility and the one open on Sundays. Call either number and we will tell you honestly which is better for your case.",
   ],
   gettingHere: [
    "For Kallambalam, head north on NH 66 and turn towards Varkala at Kallambalam junction; the centre is at Alinmoodu on that road, about twelve minutes from Attingal.",
-   "For Murukkumpuzha, head south on NH 66 for about 12 km to Thoppumukku junction. That studio has on-site parking and is open seven days a week.",
+   "For Murukkumpuzha, head south on NH 66 for about 13 km to Thoppumukku junction. That studio has on-site parking and is open seven days a week.",
   ],
   commonReasons: [
    "Root canal treatment at the centre that specialises in it",
@@ -297,7 +297,7 @@ export const areas: Area[] = [
   faqs: [
    {
     q: "Which clinic should I go to from Attingal?",
-    a: "Kallambalam is marginally closer and is the root canal centre. Murukkumpuzha is about 12 km south, is the larger facility and opens on Sundays. For a weekday root canal, Kallambalam. For weekend appointments, implants or smile design, Murukkumpuzha.",
+    a: "Kallambalam is marginally closer and is the root canal centre. Murukkumpuzha is about 13 km south, is the larger facility and opens on Sundays. For a weekday root canal, Kallambalam. For weekend appointments, implants or smile design, Murukkumpuzha.",
    },
    {
     q: "Are both clinics run by the same doctor?",
@@ -314,18 +314,18 @@ export const areas: Area[] = [
   slug: "varkala",
   name: "Varkala",
   clinic: "kallambalam",
-  km: 11,
-  mins: 15,
+  km: 8,
+  mins: 12,
   metaTitle: "Dentist in Varkala | Root Canal & Dental Clinic 15 Minutes Away",
   metaDesc:
-   "HappyTooth Dental Care & Root Canal Centre is about 11 km from Varkala on the Kallambalam road. Specialist endodontics, crowns and family dentistry. Call +91 87144 70808.",
+   "HappyTooth Dental Care & Root Canal Centre is about 8 km from Varkala on the Kallambalam road. Specialist endodontics, crowns and family dentistry. Call +91 87144 70808.",
   heading: "Dentist in Varkala",
   intro: [
-   "The Kallambalam centre sits on the Kallambalam to Varkala road, which makes it the straightforward choice for anyone in Varkala town or the cliff area: one road, about 11 km, no navigating through the city.",
+   "The Kallambalam centre sits on the Kallambalam to Varkala road, which makes it the straightforward choice for anyone in Varkala town or the cliff area: one road, about 8 km, no navigating through the city.",
    "It is the practice that built HappyTooth's name in this district, and it did so on root canal treatment specifically. Dr. Thushara Sudhakaran is an MDS in Endodontics, which is the specialisation covering root canals, pulp disease and saving teeth that have been badly infected.",
   ],
   gettingHere: [
-   "Take the Varkala to Kallambalam road east; the centre is at Alinmoodu, before Kallambalam junction. Around fifteen minutes from Varkala town.",
+   "Take the Varkala to Kallambalam road east; the centre is at Alinmoodu, before Kallambalam junction. Around twelve minutes from Varkala town.",
    "If you are visiting Varkala rather than living there, note that we also see international patients and can work to a compressed treatment schedule where the case allows it.",
   ],
   commonReasons: [
@@ -337,7 +337,7 @@ export const areas: Area[] = [
   faqs: [
    {
     q: "How far is the clinic from Varkala?",
-    a: "About 11 km along the Kallambalam road, roughly fifteen minutes. The centre is at Alinmoodu.",
+    a: "About 8 km along the Kallambalam road, roughly twelve minutes. The centre is at Alinmoodu.",
    },
    {
     q: "Can you treat me if I am only in Varkala for a short stay?",
@@ -394,19 +394,19 @@ export const areas: Area[] = [
   slug: "chirayinkeezhu",
   name: "Chirayinkeezhu",
   clinic: "kallambalam",
-  km: 12,
-  mins: 15,
+  km: 15,
+  mins: 18,
   metaTitle: "Dentist in Chirayinkeezhu | Root Canal & General Dentistry",
   metaDesc:
-   "HappyTooth Dental Care & Root Canal Centre is about 12 km from Chirayinkeezhu at Alinmoodu, Kallambalam. Specialist endodontics and family dental care.",
+   "HappyTooth Dental Care & Root Canal Centre is about 15 km from Chirayinkeezhu at Alinmoodu, Kallambalam. Specialist endodontics and family dental care.",
   heading: "Dentist in Chirayinkeezhu",
   intro: [
-   "From Chirayinkeezhu the nearer of our two clinics is Kallambalam, about 12 km north east and around fifteen minutes on the road.",
+   "From Chirayinkeezhu our Kallambalam root canal centre is about 15 km north east, around eighteen minutes on the road.",
    "It is a small centre rather than a large one, and it is organised around a single strength: saving teeth. The clinical director is an MDS in Endodontics with more than a thousand root canals behind her, and the practice built its name in this district on cases other clinics had written off.",
   ],
   gettingHere: [
-   "Head north east towards Kallambalam; the centre is at Alinmoodu on the Kallambalam to Varkala road. Roughly fifteen minutes.",
-   "Our larger Murukkumpuzha studio is about the same distance in the opposite direction and is open all seven days, so for a weekend appointment that is the one to call.",
+   "Head north east towards Kallambalam; the centre is at Alinmoodu on the Kallambalam to Varkala road. Roughly eighteen minutes.",
+   "Our larger Murukkumpuzha studio is actually a little closer, about 10 km south, and is open all seven days, so for a weekend appointment that is the one to call.",
   ],
   commonReasons: [
    "Root canal treatment and retreatment",
@@ -417,7 +417,7 @@ export const areas: Area[] = [
   faqs: [
    {
     q: "Which clinic is nearer, Kallambalam or Murukkumpuzha?",
-    a: "They are close to the same distance from Chirayinkeezhu, around 12 to 16 km. Kallambalam is the root canal centre and runs Monday to Saturday. Murukkumpuzha is the larger studio and is open all seven days.",
+    a: "Murukkumpuzha is the nearer one, about 10 km from Chirayinkeezhu, with Kallambalam about 15 km. Kallambalam is the root canal centre and runs Monday to Saturday. Murukkumpuzha is the larger studio and is open all seven days.",
    },
    {
     q: "Will treatment hurt?",
@@ -434,18 +434,18 @@ export const areas: Area[] = [
   slug: "navaikulam",
   name: "Navaikulam",
   clinic: "kallambalam",
-  km: 8,
-  mins: 10,
+  km: 3,
+  mins: 5,
   metaTitle: "Dentist in Navaikulam | Specialist Root Canal Centre 10 Minutes Away",
   metaDesc:
-   "Dental clinic about 8 km from Navaikulam at Alinmoodu, Kallambalam. Root canal treatment by an MDS Endodontist, crowns, extractions and family dentistry.",
+   "Dental clinic about 3 km from Navaikulam at Alinmoodu, Kallambalam. Root canal treatment by an MDS Endodontist, crowns, extractions and family dentistry.",
   heading: "Dentist in Navaikulam",
   intro: [
-   "Navaikulam is on NH 66 just north of Kallambalam, which makes our root canal centre the closest specialist option you have: about 8 km, roughly ten minutes.",
+   "Navaikulam is on NH 66 just north of Kallambalam, which makes our root canal centre the closest specialist option you have: about 3 km, roughly five minutes.",
    "The centre has been running since 2021 and is the practice this district knows us by. It is led by Dr. Thushara Sudhakaran, BDS, MDS in Endodontics, and the work it is known for is saving teeth that were on their way to being pulled.",
   ],
   gettingHere: [
-   "Head south on NH 66 to Kallambalam junction, then turn towards Varkala; the centre is at Alinmoodu on that road. About ten minutes in total.",
+   "Head south on NH 66 to Kallambalam junction, then turn towards Varkala; the centre is at Alinmoodu on that road. About five minutes in total.",
    "Call +91 87144 70808 before you set out if you are in pain, and we will keep a slot rather than have you wait with a toothache.",
   ],
   commonReasons: [
