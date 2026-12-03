@@ -64,7 +64,7 @@ export const localityServices: LocalityService[] = [
   ],
   gettingHere: [
    "The studio is on the ground floor of Mangalasseri Tower at Thoppumukku junction, on the main road through Murukkumpuzha. There is private parking on site with room for six or more cars, so you can pull in directly rather than circling the junction.",
-   "Patients travel to us from Attingal, Kazhakoottam, Mangalapuram, Pothencode and Menamkulam, most within a five to twenty minute drive. Being on the ground floor means no stairs, which matters more than people expect when you arrive with a swollen face and an abscess.",
+   "Patients travel to us from Attingal, Kazhakoottam, Mangalapuram, Pothencode and Menamkulam, most within a five to thirty minute drive. Being on the ground floor means no stairs, which matters more than people expect when you arrive with a swollen face and an abscess.",
   ],
   whyHereTitle: "Why have a root canal done here",
   whyHere: [

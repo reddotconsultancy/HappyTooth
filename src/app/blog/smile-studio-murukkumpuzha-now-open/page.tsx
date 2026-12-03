@@ -108,7 +108,7 @@ export default function BlogPost() {
          <ul className="list-disc pl-6 space-y-1 mt-2 text-sm">
           <li>Private parking on site, with room for six or more cars</li>
           <li>Ground floor — no stairs to manage</li>
-          <li>About 5 minutes from Mangalapuram, 10 to 15 minutes from Kazhakoottam and 15 to 20 minutes from Attingal</li>
+          <li>About 5 minutes from Mangalapuram, 15 to 20 minutes from Kazhakoottam and around half an hour from Attingal</li>
           <li>Phone: +91 73561 00602</li>
          </ul>
         </div>
