@@ -73,18 +73,18 @@ export const areas: Area[] = [
   slug: "mangalapuram",
   name: "Mangalapuram",
   clinic: "murukkumpuzha",
-  km: 6,
-  mins: 10,
-  metaTitle: "Dentist in Mangalapuram | Specialist Dental Clinic 10 Minutes Away",
+  km: 2,
+  mins: 5,
+  metaTitle: "Dentist in Mangalapuram | Specialist Dental Clinic 5 Minutes Away",
   metaDesc:
-   "Looking for a dentist near Mangalapuram? HappyTooth Smile Studio at Thoppumukku is about 6 km up NH 66, open all 7 days, with an MDS Endodontist on site. Free parking.",
+   "Looking for a dentist near Mangalapuram? HappyTooth Smile Studio at Thoppumukku is about 2 km up NH 66, open all 7 days, with an MDS Endodontist on site. Free parking.",
   heading: "Dentist in Mangalapuram",
   intro: [
    "Mangalapuram does not lack dental clinics. What it lacks, like most of the belt north of the city, is somewhere you can be sure a specialist is doing the specialist work. That is the reason most of our Mangalapuram patients give for making the short drive to Thoppumukku instead of walking into the nearest signboard.",
    "HappyTooth Smile Studio is a specialist-led practice. Your first visit is a consultation and a diagnosis, and the treatment that follows is carried out by the dentist trained for it. Root canals go to an MDS Endodontist, braces to an orthodontist, children to a paediatric dentist. A general dentist attempting all three is the normal arrangement in this area, and it is the thing we deliberately do not do.",
   ],
   gettingHere: [
-   "From Mangalapuram junction it is roughly 6 km north along NH 66, about ten minutes outside peak hours. The studio is on the ground floor of Mangalasseri Tower, right at Thoppumukku junction on the main road, so you are not hunting through side lanes.",
+   "From Mangalapuram junction it is roughly 2 km north along NH 66, about five minutes outside peak hours. The studio is on the ground floor of Mangalasseri Tower, right at Thoppumukku junction on the main road, so you are not hunting through side lanes.",
    "There is private parking on site with room for six or more cars. Being on the ground floor also means no stairs, which matters more than people expect when they arrive with a swollen face.",
   ],
   commonReasons: [
@@ -96,7 +96,7 @@ export const areas: Area[] = [
   faqs: [
    {
     q: "Is there a HappyTooth clinic in Mangalapuram itself?",
-    a: "No. We have two clinics, at Murukkumpuzha and Kallambalam. The Murukkumpuzha studio is the one that serves Mangalapuram, about 6 km away on NH 66. We would rather tell you that plainly than list an address we do not have.",
+    a: "No. We have two clinics, at Murukkumpuzha and Kallambalam. The Murukkumpuzha studio is the one that serves Mangalapuram, about 2 km away on NH 66. We would rather tell you that plainly than list an address we do not have.",
    },
    {
     q: "Do I need an appointment, or can I walk in?",
